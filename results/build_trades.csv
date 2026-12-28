@@ -1,0 +1,23 @@
+stock,entry,exit,pnl,entry_reason,exit_reason
+HCLTECH,2022-01-04,2022-01-19,-10705.74874786887,"total +3: quality +1, growth +0, value +1, trend +1, flags +0",stop loss
+HCLTECH,2022-01-19,2022-01-28,-13753.972221658332,"total +3: quality +1, growth +0, value +1, trend +1, flags +0",stop loss
+HCLTECH,2022-03-14,2022-04-20,-12593.395997620144,"total +3: quality +1, growth +0, value +1, trend +1, flags +0",stop loss
+HCLTECH,2022-12-02,2022-12-12,-13289.16017373727,"total +3: quality +1, growth +1, value +0, trend +1, flags +0",stop loss
+HINDUNILVR,2022-11-30,2023-03-16,-10781.36131743867,"total +3: quality +1, growth +1, value +0, trend +1, flags +0",stop loss
+WIPRO,2022-11-14,2023-03-21,-11086.844946360521,"total +3: quality +1, growth +1, value +1, trend +0, flags +0",stop loss
+TECHM,2023-02-27,2023-04-20,-11504.82172506355,"total +3: quality +1, growth +0, value +1, trend +1, flags +0",stop loss
+DABUR,2022-11-09,2023-05-08,-11512.328695664764,"total +3: quality +1, growth +0, value +1, trend +1, flags +0",stop loss
+BRITANNIA,2023-07-03,2023-08-09,-10825.018810109876,"total +4: quality +1, growth +1, value +1, trend +1, flags +0",stop loss
+DIVISLAB,2023-04-10,2023-08-29,29862.89453322791,"total +3: quality +1, growth +1, value +1, trend +0, flags +0","total -1: quality +0, growth +0, value -1, trend +0, flags +0"
+HINDUNILVR,2023-06-09,2024-01-24,-13733.861171820623,"total +3: quality +1, growth +1, value +0, trend +1, flags +0",stop loss
+INFY,2024-01-24,2024-03-26,-15066.355647551754,"total +3: quality +1, growth +1, value +0, trend +1, flags +0",stop loss
+TECHM,2023-05-22,2024-07-02,55294.67232881283,"total +3: quality +1, growth +0, value +1, trend +1, flags +0","total -1: quality +0, growth -1, value -1, trend +1, flags +0"
+NESTLEIND,2024-07-02,2024-10-21,-13499.197082990664,"total +3: quality +1, growth +1, value +0, trend +1, flags +0",stop loss
+ITC,2022-01-18,2024-12-31,175831.09313709947,"total +3: quality +1, growth +0, value +1, trend +1, flags +0",period end
+HCLTECH,2022-12-15,2024-12-31,124663.10128326867,"total +3: quality +1, growth +1, value +0, trend +1, flags +0",period end
+WIPRO,2023-05-02,2024-12-31,72338.29985146705,"total +3: quality +1, growth +1, value +1, trend +0, flags +0",period end
+DRREDDY,2023-07-03,2024-12-31,722.4119485369433,"total +4: quality +1, growth +1, value +1, trend +1, flags +0",period end
+SUNPHARMA,2023-08-09,2024-12-31,74033.55057051498,"total +4: quality +1, growth +1, value +1, trend +1, flags +0",period end
+BRITANNIA,2023-08-29,2024-12-31,8768.321453403536,"total +3: quality +1, growth +1, value +1, trend +0, flags +0",period end
+CIPLA,2024-07-02,2024-12-31,5978.983463529934,"total +4: quality +1, growth +1, value +1, trend +1, flags +0",period end
+INFY,2024-10-31,2024-12-31,6696.232897459267,"total +3: quality +1, growth +1, value +1, trend +0, flags +0",period end

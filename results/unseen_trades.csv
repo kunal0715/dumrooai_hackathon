@@ -1,0 +1,10 @@
+stock,entry,exit,pnl,entry_reason,exit_reason
+CIPLA,2025-01-02,2025-01-27,-10665.21356258649,"total +3: quality +1, growth +1, value +1, trend +0, flags +0",stop loss
+DRREDDY,2025-01-02,2025-01-27,-13830.25322484551,"total +3: quality +1, growth +1, value +1, trend +0, flags +0",stop loss
+HCLTECH,2025-01-02,2025-01-28,-12241.003479579696,"total +3: quality +1, growth +1, value +0, trend +1, flags +0",stop loss
+SUNPHARMA,2025-01-02,2025-01-29,-12741.122352312741,"total +3: quality +1, growth +1, value +0, trend +1, flags +0",stop loss
+ITC,2025-01-02,2025-02-11,-10746.252483016113,"total +4: quality +1, growth +1, value +1, trend +1, flags +0",stop loss
+TCS,2025-01-13,2025-02-20,-12361.524045671627,"total +3: quality +1, growth +1, value +0, trend +1, flags +0",stop loss
+INFY,2025-01-02,2025-02-28,-9187.624308248822,"total +3: quality +1, growth +1, value +0, trend +1, flags +0",max drawdown limit
+DRREDDY,2025-01-27,2025-02-28,-9716.178674794355,"total +3: quality +1, growth +1, value +1, trend +0, flags +0",max drawdown limit
+CIPLA,2025-02-01,2025-02-28,-3547.5765247545933,"total +3: quality +1, growth +1, value +1, trend +0, flags +0",max drawdown limit
